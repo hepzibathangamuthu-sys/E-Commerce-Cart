@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🛒 Shopping cart</h1>
+
+<div class="products">
+  <div class="card">
+    <h3>T-Shirt</h3>
+    <p>₹500</p>
+    <button onclick="addProduct('T-Shirt',500,5)">Add</button>
+  </div>
+
+  <div class="card">
+    <h3>Shoes</h3>
+    <p>₹1200</p>
+    <button onclick="addProduct('Shoes',1200,3)">Add</button>
+  </div>
+
+  <div class="card">
+    <h3>Watch</h3>
+    <p>₹800</p>
+    <button onclick="addProduct('Watch',800,2)">Add</button>
+  </div>
+</div>
+
+<div class="cart">
+  <h2>Your Cart</h2>
+
+  <div id="cartBox"></div>
+
+  <div class="coupon">
+    <input id="coupon" placeholder="Enter coupon (SAVE10)">
+    <button onclick="applyCoupon()">Apply</button>
+  </div>
+
+  <h3>Subtotal: ₹<span id="subtotal">0</span></h3>
+  <h3>Discount: ₹<span id="discount">0</span></h3>
+  <h2>Total: ₹<span id="total">0</span></h2>
+
+  <button onclick="clearCart()" class="clear">Clear Cart</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
